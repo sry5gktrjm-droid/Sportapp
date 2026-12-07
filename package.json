@@ -1,0 +1,12 @@
+{
+  "name": "dozers-athletic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dozers Athletic – Trainings-App mit Push-Erinnerungen",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.9",
+    "nodemailer": "^10.6.3",
+    "web-push": "^4.0.0"
+  }
+}
